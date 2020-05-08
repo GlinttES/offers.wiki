@@ -75,7 +75,7 @@ Partiendo de la base de un entorno participativo y de compañerismo, una oficina
 •	Beneficios sociales: seguro médico, teléfono móvil
 •	Opción de teletrabajo después de comprobada autonomía
 
-## ¿Cómo aplico?
-Envíe su CV y carta de motivación a gabriel.pazos@glintt.com, con la referencia: DRH20_20 Desarrollador Backend.
+## Cómo aplico
+Envíe su CV a gabriel.pazos@glintt.com, con la referencia: DRH20_20 Desarrollador Backend.
 
 
