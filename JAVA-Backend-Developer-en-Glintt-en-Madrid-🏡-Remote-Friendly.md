@@ -8,16 +8,16 @@ La tecnología que estamos construyendo permite a nuestro cliente crecer en el m
 Formarás parte del squad de Desarrollo Backend de un microservicio dentro del equipo de tecnología, formado por excelentes profesionales fullstack. 
 El equipo está compuesto ahora mismo por más de una decena de compañeros que se encargan de desarrollar las APIs, los microservicios, y todo lo que se mueve por detrás del sistema. No solo bien, sino muy rápido.
 Para ello buscamos:
-* •	Buenos programadores. El lenguaje de programación es JAVA11, aquí es donde te queremos.
-* •	Que tengas experiencia en javascript, html, css, etc.
-* •	Que conozca la programación reactiva. El cliente trabaja con Vert.x
-* •	Para el manejo de datos se requiere conocimientos de PL/SQL y bases de datos relacionales. Todo eso sumado a las mejores prácticas para usar y modelar los datos. 
-* •	Que conozcas la Cloud. En este caso la Cloud de Google
-* •	La integración continua con Jenkins
-* •	Conocimientos de Kuberneters y Dockers.
-* •	Contribuirás al desarrollo no solo de su herramienta Billing Core, sino también de otras herramientas internas que os hagan más eficaces.
-* •	Trabajamos con modelos de gestión Ágil.
-* •	Y nos encantaría conocer tu experiencia previa en el sector de las TELCO.
+* Buenos programadores. El lenguaje de programación es JAVA11, aquí es donde te queremos.
+* Que tengas experiencia en javascript, html, css, etc.
+* Que conozca la programación reactiva. El cliente trabaja con Vert.x
+* Para el manejo de datos se requiere conocimientos de PL/SQL y bases de datos relacionales. Todo eso sumado a las mejores prácticas para usar y modelar los datos. 
+* Que conozcas la Cloud. En este caso la Cloud de Google
+* La integración continua con Jenkins
+* Conocimientos de Kuberneters y Dockers.
+* Contribuirás al desarrollo no solo de su herramienta Billing Core, sino también de otras herramientas internas que os hagan más eficaces.
+* Trabajamos con modelos de gestión Ágil.
+* Y nos encantaría conocer tu experiencia previa en el sector de las TELCO.
 
 ## En 1 mes...
 Después del primer mes ya sabrás cómo está todo montado, te habrás empapado de nuestra cultura y visión, te habrás reunido con todos los equipos y sabrás qué es lo que hacen tus compañeros y qué necesitan.
@@ -41,39 +41,39 @@ Para finales de este 2020 se prevé que el CRM esté totalmente en la nube con u
 
 # Cuándo lo harás
 Trabajamos con horarios flexibles, fomentamos la confianza y la conciliación, por lo que, si necesitas trabajar en remoto, solo tienes que comunicarlo al equipo. El horario base es de 9 a 18, y tenemos jornada intensiva los viernes y en verano pero hay cosas que comentar ;)
-* •	El horario es sumamente flexible, todos somos diferentes y tenemos distintas necesidades
-* •	Por la mañana después del desayuno, es el daily standup, así que toca soltar el móvil, tener preparado qué vas a decir, y estar atento al resto del equipo.
-* •	La weekly es importante estar muy participativo y abierto. Es un momento clave para juntarnos equipo y cliente.
-* •	Una vez al mes organizamos un Steering donde vienen los gestores de Portugal. Tu presencia y/o feedback serán bienvenidos. 
+* El horario es sumamente flexible, todos somos diferentes y tenemos distintas necesidades
+* Por la mañana después del desayuno, es el daily standup, así que toca soltar el móvil, tener preparado qué vas a decir, y estar atento al resto del equipo.
+* La weekly es importante estar muy participativo y abierto. Es un momento clave para juntarnos equipo y cliente.
+* Una vez al mes organizamos un Steering donde vienen los gestores de Portugal. Tu presencia y/o feedback serán bienvenidos. 
 
 # Dónde lo harás
 Las oficinas del cliente están en Alcobendas, con acceso en bus y metro y posibilidades de aparcar. Tenemos un centro comercial y algunos bares alrededor.
 Encontrarás café e infusiones, fruta fresca dos días a la semana y, si quieres, podrás comer en la cocina con tus compañeros.
 
 ## Qué pedimos
-* •	Que tengas experiencia en programación en JAVA 11 y RxJava
-* •	Experiencia en arquitectura de microservicios
-* •	Que hables con fluidez en español … el inglés no es necesario
-* •	Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar. Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente
-* •	Que compartas conocimiento y quieras descubrir nuevas formas de hacer mejor tu trabajo
-* •	Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks
+* Que tengas experiencia en programación en JAVA 11 y RxJava
+* Experiencia en arquitectura de microservicios
+* Que hables con fluidez en español … el inglés no es necesario
+* Que tengas un graduado en ciencias de la computación, telecomunicaciones, matemáticas, física o similar. Que sepas crecer en entornos colaborativos tipo startup, con requisitos y prioridades que cambian rápidamente
+* Que compartas conocimiento y quieras descubrir nuevas formas de hacer mejor tu trabajo
+* Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks
 
 ## Nice to have
-* •	Que conozcas la programación reactiva (VERT.X, nodejs, GO).
-* •	Buena comprensión de los fundamentos de Docker y DevOps
-* •	Capacidad para escribir pruebas efectivas de unidad e integración / e2e
-* •	Que hayas programado microservicios (Kubernetes/ Docker) con anterioridad
-* •	Que te encuentres cómodo trabajando con contenedores en entornos cloud y estés familiarizado con la integración de APIs públicas y privadas
-* •	Que estés familiarizado con Rest APIS y Jenkins
+* Que conozcas la programación reactiva (VERT.X, nodejs, GO).
+* Buena comprensión de los fundamentos de Docker y DevOps
+* Capacidad para escribir pruebas efectivas de unidad e integración / e2e
+* Que hayas programado microservicios (Kubernetes/ Docker) con anterioridad
+* Que te encuentres cómodo trabajando con contenedores en entornos cloud y estés familiarizado con la integración de APIs públicas y privadas
+* Que estés familiarizado con Rest APIS y Jenkins
 
 ## Qué ofrecemos
 Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
-* •	Rango salarial acorde con tu experiencia, de 32 a 35K € 
-* •	Formación
-* •	Plan de carrera
-* •	Retribución flexible por objetivos
-* •	Beneficios sociales: seguro médico, teléfono móvil
-* •	Opción de teletrabajo después de comprobada autonomía
+* Rango salarial acorde con tu experiencia, de 32 a 35K € 
+* Formación
+* Plan de carrera
+* Retribución flexible por objetivos
+* Beneficios sociales: seguro médico, teléfono móvil
+* Opción de teletrabajo después de comprobada autonomía
 
 ## Cómo aplico
 Envíe su CV a gabriel.pazos@glintt.com, con la referencia: DRH20_20 Desarrollador Backend.
