@@ -39,7 +39,7 @@ En este proyecto las reuniones y decisiones se hacen de forma colaborativa, el f
 Trabajarás mano a mano con todo el equipo de Tech y Producto. Hay una muy buena relación personal entre todos ellos y un gran profesionalismo por las decisiones que cada uno toma en su área. Esperan de ti que te autogestiones, y busques la excelencia en tu trabajo.
 Para finales de este 2020 se prevé que el CRM esté totalmente en la nube con un equipo de más de 120 personas, y crecerá mucho más a lo largo de 2021, por lo que la perspectiva de crecimiento y el plan de carrera de quien entre ahora son brutales.
 
-# Cuando lo harás
+# Cuándo lo harás
 Trabajamos con horarios flexibles, fomentamos la confianza y la conciliación, por lo que, si necesitas trabajar en remoto, solo tienes que comunicarlo al equipo. El horario base es de 9 a 18, y tenemos jornada intensiva los viernes y en verano pero hay cosas que comentar ;)
 •	El horario es sumamente flexible, todos somos diferentes y tenemos distintas necesidades
 •	Por la mañana después del desayuno, es el daily standup, así que toca soltar el móvil, tener preparado qué vas a decir, y estar atento al resto del equipo.
@@ -50,7 +50,7 @@ Trabajamos con horarios flexibles, fomentamos la confianza y la conciliación, p
 Las oficinas del cliente están en Alcobendas, con acceso en bus y metro y posibilidades de aparcar. Tenemos un centro comercial y algunos bares alrededor.
 Encontrarás café e infusiones, fruta fresca dos días a la semana y, si quieres, podrás comer en la cocina con tus compañeros.
 
-# Qué pedimos
+## Qué pedimos
 •	Que tengas experiencia en programación en JAVA 11 y RxJava
 •	Experiencia en arquitectura de microservicios
 •	Que hables con fluidez en español … el inglés no es necesario
@@ -58,7 +58,7 @@ Encontrarás café e infusiones, fruta fresca dos días a la semana y, si quiere
 •	Que compartas conocimiento y quieras descubrir nuevas formas de hacer mejor tu trabajo
 •	Que tengas una mentalidad de ingeniería de software y que te esfuerces por escribir código elegante, mantenible y no tengas problemas trabajando con diferentes stacks
 
-# Nice to have
+## Nice to have
 •	Que conozcas la programación reactiva (VERT.X, nodejs, GO).
 •	Buena comprensión de los fundamentos de Docker y DevOps
 •	Capacidad para escribir pruebas efectivas de unidad e integración / e2e
@@ -66,7 +66,7 @@ Encontrarás café e infusiones, fruta fresca dos días a la semana y, si quiere
 •	Que te encuentres cómodo trabajando con contenedores en entornos cloud y estés familiarizado con la integración de APIs públicas y privadas
 •	Que estés familiarizado con Rest APIS y Jenkins
 
-# Qué ofrecemos
+## Qué ofrecemos
 Partiendo de la base de un entorno participativo y de compañerismo, una oficina chula y el siempre deseado horario flexible, ofrecen esto :)
 •	Rango salarial acorde con tu experiencia, de 32 a 35K € 
 •	Formación
@@ -75,7 +75,7 @@ Partiendo de la base de un entorno participativo y de compañerismo, una oficina
 •	Beneficios sociales: seguro médico, teléfono móvil
 •	Opción de teletrabajo después de comprobada autonomía
 
-# ¿Cómo aplico?
+## ¿Cómo aplico?
 Envíe su CV y carta de motivación a gabriel.pazos@glintt.com, con la referencia: DRH20_20 Desarrollador Backend.
 
 
