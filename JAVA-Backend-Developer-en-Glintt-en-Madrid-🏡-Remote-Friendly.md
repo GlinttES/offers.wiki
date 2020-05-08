@@ -1,6 +1,6 @@
-Estamos buscando a los mejores desarrolladores JAVA con experiencia en Microservicios para trabajar en la transformación digital de importante TELCO del IBEX35, el Grupo Mas Movil, con más de 5 años de experiencia.
+Estamos buscando a los mejores desarrolladores JAVA con experiencia en Microservicios para trabajar en la transformación digital de importante TELCO del IBEX35, el [Grupo Mas Movil](https://www.grupomasmovil.com/), con más de 5 años de experiencia.
 
-Somos GLINTT, una multinacional constituida en Portugal, con más de 1000 empleados cuyo objetivo es ayudar a las industrias a digitalizarse a través de un uso adecuado de la Tecnología. Con más de 20 años de experiencia estamos creciendo en el mercado español de la mano de los mejores desarrolladores.
+Somos [GLINTT](www.glintt.es), una multinacional constituida en Portugal, con más de 1000 empleados cuyo objetivo es ayudar a las industrias a digitalizarse a través de un uso adecuado de la Tecnología. Con más de 20 años de experiencia estamos creciendo en el mercado español de la mano de los mejores desarrolladores.
 
 La tecnología que estamos construyendo permite a nuestro cliente crecer en el mercado de las telecomunicaciones y atender a su creciente red de usuarios de forma ágil y escalable. En particular buscamos profesionales para la mejora de las operativas de sus televentas y POS (Puntos de Servicio) (ventas, consultas, modificaciones y otras operativas de negocio). Si te interesa el puesto, a continuación, te damos todos los detalles. 
 
